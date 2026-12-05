@@ -1,6 +1,8 @@
 # Sightline QA: design v1
 
-> **Status: DRAFT, awaiting approval.** Nothing below is built yet.
+> **Status: APPROVED as written, 2026-12-05.** Open questions (§13) take the
+> proposed defaults until answered: one model for all modes, N = 1 run per
+> story and mode, stories GH-01..04, three triage classes; Copilot test in M6.
 > AI-DLC references are to [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows)
 > at tag **v2.11.5**; Ghost references are to TryGhost/Ghost at **v6.81.2**.
 > Items marked **(verify)** are assumptions to check before relying on them.
