@@ -1,0 +1,21 @@
+# Local Ghost for QA experiments. SQLite, no mail, no Stripe. Bound to localhost only.
+services:
+  ghost:
+    image: ghost:${GHOST_TAG:-6-alpine}
+    ports:
+      - "127.0.0.1:2368:2368"
+    environment:
+      NODE_ENV: development
+      url: http://localhost:2368
+      database__client: sqlite3
+      database__connection__filename: /var/lib/ghost/content/data/ghost.db
+      database__useNullAsDefault: "true"
+      # New-device sign-in otherwise emails a verification code; there is no mail here.
+      security__staffDeviceVerification: "false"
+      mail__transport: SMTP
+      mail__options__host: localhost
+      mail__options__port: "1025"
+    volumes:
+      - ghost-content:/var/lib/ghost/content
+volumes:
+  ghost-content:

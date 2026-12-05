@@ -1,0 +1,22 @@
+# Secrets and login state: never commit
+.env
+.env.*
+!.env.example
+**/.auth/
+*.storageState.json
+
+# Node / Playwright
+node_modules/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Plugin build output
+dist/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/mcp.json
